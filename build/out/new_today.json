@@ -1,70 +1,37 @@
 [
  {
-  "id": "EPMS-81291",
-  "title": "Repair of I.T. Equipments",
-  "buyer": "Finance Division",
-  "score": 52,
+  "id": "EPMS-81215",
+  "title": "Provision of Health Insurance Services for SMEDA Employees",
+  "buyer": "Small and Medium Enterprises Development Authority (SMEDA)",
+  "score": 62,
   "band": "Qualify",
-  "play": "partner",
+  "play": "lead",
   "sbus": [
-   "Enterprise"
+   "Financial"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "JazzSure General Insurance & Bonds",
+   "Embedded Life & Health Insurance (FikrFree, partners)"
   ],
-  "closes": "2026-12-15",
-  "days": 16,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081291E"
+  "closes": "2026-12-07",
+  "days": 8,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081215E"
  },
  {
-  "id": "EPMS-80758",
-  "title": "T-4272-FA-REQ-1126-1-00081-SUPPLY OF MULTIMEDIA PROJECTOR (As per BOQ)",
-  "buyer": "Pakistan Security Printing Corporaion (PSPC) Pakistan Security Printing Corporation (PSPC)",
-  "score": 40,
-  "band": "Watch",
-  "play": "partner",
+  "id": "EPMS-18399",
+  "title": "Procurement of Static Energy Meter Single Phase AMI",
+  "buyer": "Power Division",
+  "score": 58,
+  "band": "Qualify",
+  "play": "lead",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-02",
-  "days": 3,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080758E"
- },
- {
-  "id": "EPADS-219705",
-  "title": "Special Repair of MIS Room # 247 & 251 at WAPDA House Peshawar.",
-  "buyer": "TESCO",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj System Integration, DevOps & Managed Services"
+   "M2M Connectivity"
   ],
   "closes": "2026-11-30",
   "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/219705"
- },
- {
-  "id": "EPADS-219624",
-  "title": "Procurement of CCTV Camera",
-  "buyer": "Pakistan Scientific and Technological Information Centre (PASTIC)",
-  "score": 33,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-11-29",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/219624"
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018399E"
  }
 ]
