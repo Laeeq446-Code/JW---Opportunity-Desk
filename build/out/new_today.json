@@ -1,37 +1,53 @@
 [
  {
-  "id": "EPMS-81215",
-  "title": "Provision of Health Insurance Services for SMEDA Employees",
-  "buyer": "Small and Medium Enterprises Development Authority (SMEDA)",
-  "score": 62,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Financial"
-  ],
-  "products": [
-   "JazzSure General Insurance & Bonds",
-   "Embedded Life & Health Insurance (FikrFree, partners)"
-  ],
-  "closes": "2026-12-07",
-  "days": 8,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081215E"
- },
- {
-  "id": "EPMS-18399",
-  "title": "Procurement of Static Energy Meter Single Phase AMI",
-  "buyer": "Power Division",
-  "score": 58,
-  "band": "Qualify",
-  "play": "lead",
+  "id": "EPMS-18285",
+  "title": "PROCUREMENT OF DESKTOP COMPUTER FOR SNS COMPUTER LAB, NUST H-12 CAMPUS, ISLAMABAD",
+  "buyer": "Higher Education Commission (HEC)",
+  "score": 45,
+  "band": "Watch",
+  "play": "partner",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "M2M Connectivity"
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-02",
+  "days": 2,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018285E"
+ },
+ {
+  "id": "EPADS-219951",
+  "title": "Procurement of AI Team License Subscription (Claude or Equalvant,5 Seats, 12 Months)",
+  "buyer": "FESCO",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
   ],
   "closes": "2026-11-30",
-  "days": 1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018399E"
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/219951"
+ },
+ {
+  "id": "EPADS-219861",
+  "title": "Repairing of Computer Hardware",
+  "buyer": "Mandi Bahauddin Postal Division",
+  "score": 28,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-11-30",
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/219861"
  }
 ]

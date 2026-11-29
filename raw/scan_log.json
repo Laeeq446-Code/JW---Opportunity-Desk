@@ -1,1 +1,1 @@
-{"at": "2026-11-29T11:57:09.000Z", "sources": {"epads": {"ok": true, "rows": 1318, "secs": 36}, "epms": {"ok": true, "rows": 1959, "secs": 93}, "wb": {"ok": true, "rows": 32, "secs": 8}, "pitb": {"ok": true, "rows": 462, "secs": 9}, "news": {"ok": false, "error": "no news items", "secs": 123}}}
+{"at": "2026-11-29T21:18:14.000Z", "sources": {"epads": {"ok": true, "rows": 1330, "secs": 36}, "epms": {"ok": true, "rows": 1871, "secs": 91}, "wb": {"ok": true, "rows": 32, "secs": 8}, "pitb": {"ok": true, "rows": 462, "secs": 6}, "news": {"ok": true, "rows": 329, "secs": 18}}}
