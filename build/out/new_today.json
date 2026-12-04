@@ -1,79 +1,10 @@
 [
  {
-  "id": "EPADS-226626",
-  "title": "Provision of GPON Services at B.I.S.E Abbottabad",
+  "id": "EPADS-138324",
+  "title": "Replacement of Voice Core Network with Cloud based solution as Active/Standby Nodes at Islamabad and Karachi",
   "buyer": "National Telecommunication Corporation (NTC)",
-  "score": 65,
+  "score": 79,
   "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Connectivity"
-  ],
-  "products": [
-   "FTTH Programme (B2B2C)"
-  ],
-  "closes": "2026-12-23",
-  "days": 19,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226626"
- },
- {
-  "id": "EPADS-224022",
-  "title": "Essential Spares for Glacial Lake Outburst Flood Early Warning System (GLOF-EWS)",
-  "buyer": "Pakistan Meteorological Department (PMD)",
-  "score": 64,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Quantica Infinity IoT Platform & LoRaWAN"
-  ],
-  "closes": "2026-12-15",
-  "days": 11,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/224022"
- },
- {
-  "id": "EPMS-81692",
-  "title": "Renewal of Maintenance & Support of Avaya IP Telephony system",
-  "buyer": "State Bank of Pakistan (SBP)",
-  "score": 63,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Connectivity"
-  ],
-  "products": [
-   "Business Telephony & Contact Centre"
-  ],
-  "closes": "2026-12-17",
-  "days": 13,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081692E"
- },
- {
-  "id": "EPADS-214371",
-  "title": "HIRING OF SERVICES FOR RENEWAL OF SAP ENTERPRISE SUPPORT / SAP LICENSE ANNUAL MAINTENANCE FEE FOR EXISTING SAP LICENSES FROM SAP AUTHORIZED (VARs)",
-  "buyer": "MEPCO",
-  "score": 62,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)",
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
-  "closes": "2026-12-14",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/214371"
- },
- {
-  "id": "EPADS-221841",
-  "title": "Podcast Production and Guest Hosting Services for the CATI Podcast Series",
-  "buyer": "Pakistan Airports Authority / CAA",
-  "score": 62,
-  "band": "Qualify",
   "play": "lead",
   "sbus": [
    "Enterprise"
@@ -81,32 +12,67 @@
   "products": [
    "Garaj Sovereign Cloud (IaaS, Storage, DBaaS)"
   ],
-  "closes": "2026-12-14",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/221841"
+  "closes": "2026-12-15",
+  "days": 11,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/138324"
  },
  {
-  "id": "EPADS-225087",
-  "title": "Procurement of Mobile Registration Tablets with Allied Accessories (NADRA-HQ-RFB-137/2026)",
-  "buyer": "NADRA",
-  "score": 60,
-  "band": "Qualify",
-  "play": "partner",
+  "id": "PITB-2ef4e868",
+  "title": "PROCUREMENT OF NETWORKING SOLUTION ON TURNKEY BASIS FOR CHILDREN HOSPITAL, RAWALPINDI PROEJCT (ITOPS - 16)",
+  "buyer": "Punjab Information Technology Board (PITB)",
+  "score": 65,
+  "band": "Pursue",
+  "play": "lead",
   "sbus": [
-   "Enterprise"
+   "Connectivity"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "Managed Network, NOCaaS & Professional Services"
   ],
   "closes": "2026-12-21",
   "days": 17,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225087"
+  "u": "https://pitb.gov.pk/system/files?file=BD_ITOPS_16_Published_0.pdf"
  },
  {
-  "id": "EPADS-215085",
-  "title": "Procurement of Desktop Computers",
+  "id": "EPADS-227463",
+  "title": "PROCUREMENT OF OUTDOOR FULL COLOR SMD LED VIDEO WALL SYSTEMS QTY.06 AT JINNAH INT’L AIRPORT KARACHI, ALLAMA IQBAL INT’L AIRPORT LAHORE AND ISLAMABAD INT’L AIRPORT (WITH INSTALLATION, COMMISSIONING, TESTING & TRAINING)-I/T No.HQPAA/1992/390/XXLN",
+  "buyer": "Pakistan Airports Authority / CAA",
+  "score": 64,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-22",
+  "days": 18,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/227463"
+ },
+ {
+  "id": "EPADS-165123",
+  "title": "Procurement for License Renewal of Symantec Data Loss Prevention (DLP) Enterprise Suite",
+  "buyer": "Securities & Exchange Commission (SECP)",
+  "score": 62,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Security & MSSP",
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
+  ],
+  "closes": "2026-12-15",
+  "days": 11,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/165123"
+ },
+ {
+  "id": "EPADS-206511",
+  "title": "PROCUREMENT OF LAPTOP COMPUTERS",
   "buyer": "National Bank of Pakistan (NBP)",
-  "score": 58,
+  "score": 56,
   "band": "Qualify",
   "play": "partner",
   "sbus": [
@@ -117,250 +83,81 @@
   ],
   "closes": "2026-12-14",
   "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/215085"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/206511"
  },
  {
-  "id": "EPMS-81647",
-  "title": "Procurement of Microsoft Office 365 Licenses, Operations Support, and Migration Services",
-  "buyer": "Higher Education Commission (HEC)",
-  "score": 58,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
-  ],
-  "closes": "2026-12-14",
-  "days": 10,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081647E"
- },
- {
-  "id": "EPADS-226455",
-  "title": "FCS/MDR/TE/051/26",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-14",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226455"
- },
- {
-  "id": "EPADS-226545",
-  "title": "FCS/MDR/TE/052/26",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-15",
-  "days": 11,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226545"
- },
- {
-  "id": "EPADS-227187",
-  "title": "FCS/MDR/TE/053/26",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-15",
-  "days": 11,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/227187"
- },
- {
-  "id": "EPADS-227265",
-  "title": "FCS/MDR/TE/054/26",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-16",
-  "days": 12,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/227265"
- },
- {
-  "id": "EPADS-227307",
-  "title": "FCS/MDR/TE/055/26",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-16",
-  "days": 12,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/227307"
- },
- {
-  "id": "EPMS-18671",
-  "title": "Procurement of MS Office LTSC 2024 Licenses",
-  "buyer": "Securities & Exchange Commission (SECP)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
-  ],
-  "closes": "2026-12-03",
-  "days": -1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018671E"
- },
- {
-  "id": "EPMS-81644",
-  "title": "Procurement of Desktop Computers",
-  "buyer": "National Bank of Pakistan (NBP)",
+  "id": "EPADS-227754",
+  "title": "PARCO Pearl Gas TPL Reinsurance Coverage 2027",
+  "buyer": "Ministry of Commerce",
   "score": 55,
   "band": "Qualify",
-  "play": "partner",
+  "play": "lead",
+  "sbus": [
+   "Financial"
+  ],
+  "products": [
+   "JazzSure General Insurance & Bonds"
+  ],
+  "closes": "2026-12-24",
+  "days": 20,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/227754"
+ },
+ {
+  "id": "EPADS-227871",
+  "title": "TENDER TO AUTHORIZED PARTNERS FOR PROVIDING MAINTENANCE SUPPORT OF ENTERPRISE EMAIL SECURITY GATEWAY APPLIANCE FOR NIT HEAD OFFICE, KARACHI",
+  "buyer": "National Investment Trust (NIT)",
+  "score": 54,
+  "band": "Qualify",
+  "play": "lead",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "Garaj Security & MSSP"
   ],
   "closes": "2026-12-14",
   "days": 10,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081644E"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/227871"
  },
  {
-  "id": "EPMS-81606",
-  "title": "Provisioning of Desktop Computers & Furniture for ECE Lab",
+  "id": "EPMS-18295",
+  "title": "PROCUREMENT OF NAS (NETWORK ATTACHED STORAGE) FOR NUST DISASTER RECOVERY (DR) SITE PNEC KARACHI – NUST H-12 CAMPUS, ISLAMABAD",
   "buyer": "Higher Education Commission (HEC)",
   "score": 52,
   "band": "Qualify",
-  "play": "partner",
+  "play": "lead",
   "sbus": [
    "Enterprise"
   ],
   "products": [
+   "Garaj Backup, DR & Digital Park Colocation",
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-07",
-  "days": 3,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081606E"
+  "closes": "2026-12-04",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018295E"
  },
  {
-  "id": "EPMS-80747",
-  "title": "TENDER NOTICE FOR PROVISIONING AND INSTALLATION OF QTY-02 NEW UNDER VEHICLE SURVEILLANCE SYSTEM (UVSS) AT MAIN ENTRANCE GATE OF FIAP, FAISALABAD INTERNATIONAL AIRPORT",
+  "id": "EPADS-199419",
+  "title": "UNMANNED AIRCRAFT REGISTRATION AND TRAFFIC MANAGEMENT SYSTEM FOR PAKISTAN CIVIL AVIATION AUTHORITY & PAKISTAN AIRPORTS AUTHORITY",
   "buyer": "Pakistan Airports Authority / CAA",
-  "score": 52,
+  "score": 51,
   "band": "Qualify",
-  "play": "partner",
+  "play": "lead",
   "sbus": [
    "Enterprise"
   ],
   "products": [
    "IoT Solutions & Smart City"
   ],
-  "closes": "2026-12-03",
-  "days": -1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080747E"
+  "closes": "2026-12-08",
+  "days": 4,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/199419"
  },
  {
-  "id": "EPMS-81448",
-  "title": "PROCUREMENT OF SERVER HARDWARE",
-  "buyer": "National Bank of Pakistan (NBP)",
-  "score": 51,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-11",
-  "days": 7,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081448E"
- },
- {
-  "id": "EPADS-225813",
-  "title": "Planning, digitization, preparation, development, testing and handover of interactive virtual tours of prominent museums of Pakistan",
-  "buyer": "Department of Archaeology & Museums",
-  "score": 49,
-  "band": "Watch",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
-  "closes": "2026-12-16",
-  "days": 12,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225813"
- },
- {
-  "id": "EPADS-225276",
-  "title": "Tender No. PO/CPD/43/2026 PROCUREMENT OF LAPTOPS FOR PRINCIPAL OFFICE AND ALL OFFICES ACROSS PAKISTAN",
-  "buyer": "State Life Insurance Corporation",
-  "score": 49,
-  "band": "Watch",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-14",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225276"
- },
- {
-  "id": "EPMS-18412",
-  "title": "Procurement of Cash-in-Transit (CIT) Services for Transportation of National Prize Bonds and Banknotes",
-  "buyer": "State Bank of Pakistan (SBP)",
-  "score": 44,
-  "band": "Watch",
-  "play": "lead",
-  "sbus": [
-   "Financial"
-  ],
-  "products": [
-   "Mobilink Bank Accounts & Deposits"
-  ],
-  "closes": "2026-12-03",
-  "days": -1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018412E"
- },
- {
-  "id": "EPMS-80713",
-  "title": "DESKTOP COMPUTER WITH 22-INCH LCD MONITOR - BUI H11 CAMPUS",
-  "buyer": "Public universities and boards",
+  "id": "EPMS-81722",
+  "title": "Procurement of Backup Laptop For CEO",
+  "buyer": "Pakistan State Oil (PSO)",
   "score": 43,
   "band": "Watch",
   "play": "partner",
@@ -370,30 +167,30 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-03",
-  "days": -1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080713E"
+  "closes": "2026-12-09",
+  "days": 5,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081722E"
  },
  {
-  "id": "EPADS-214692",
-  "title": "PROCUREMENT OF HIGH-PERFORMANCE LAPTOPS FOR IT CELL DEVELOPERS",
-  "buyer": "FBISE",
-  "score": 41,
+  "id": "EPMS-80724",
+  "title": "Engagement of a Consultancy Firm to Establish the Development Center for State Bank of Pakistan and State Bank of Pakistan BSC Officers",
+  "buyer": "State Bank of Pakistan (SBP)",
+  "score": 42,
   "band": "Watch",
-  "play": "partner",
+  "play": "lead",
   "sbus": [
-   "Enterprise"
+   "Financial"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "Mobilink Bank Accounts & Deposits"
   ],
-  "closes": "2026-12-14",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/214692"
+  "closes": "2026-12-04",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080724E"
  },
  {
-  "id": "EPADS-225840",
-  "title": "PROCUREMENT OF LAPTOPS FOR ICT OFFICERS, NUST H-12 CAMPUS, ISLAMABAD",
+  "id": "EPADS-227763",
+  "title": "Procurement of IT Equipment for EG & CS Dte, Rector Sectt",
   "buyer": "NUST",
   "score": 41,
   "band": "Watch",
@@ -404,15 +201,66 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-16",
-  "days": 12,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225840"
+  "closes": "2026-12-15",
+  "days": 11,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/227763"
  },
  {
-  "id": "EPMS-81663",
-  "title": "PROCUREMENT OF IT EQUIPMENT",
-  "buyer": "Defence procurement directorates",
-  "score": 41,
+  "id": "EPADS-228219",
+  "title": "Replacement of misc. items for repair of CCTV Camera for Beat 22 Sector N-5 C III Rahim Yar Khan",
+  "buyer": "National Highways & Motorway Police (NHMP)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-05",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228219"
+ },
+ {
+  "id": "EPADS-222510",
+  "title": "Supply of one Brand New Desktop PC Core i7 (non-converted) 14th Gen 16GB RAM 1 TB SSD",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-07",
+  "days": 3,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/222510"
+ },
+ {
+  "id": "EPADS-206781",
+  "title": "Internet Services (50 Mbps)",
+  "buyer": "Sectoral Mapping & Regulatory Transformation (SMART)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Business Internet (DIA) & Hosting"
+  ],
+  "closes": "2026-12-08",
+  "days": 4,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/206781"
+ },
+ {
+  "id": "EPMS-18551",
+  "title": "Supply and Installation of IT Equipment for the Establishment of a Podcast Studio at HEC-NAHE",
+  "buyer": "Higher Education Commission (HEC)",
+  "score": 36,
   "band": "Watch",
   "play": "partner",
   "sbus": [
@@ -421,135 +269,66 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-17",
-  "days": 13,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081663E"
- },
- {
-  "id": "EPADS-226398",
-  "title": "PROCUREMENT OF MISCELLANIOUS ITEMS FOR BEAT-14 QUETTA (MIS POINT)",
-  "buyer": "National Highways & Motorway Police (NHMP)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
   "closes": "2026-12-04",
   "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226398"
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018551E"
  },
  {
-  "id": "EPADS-226905",
-  "title": "Wndows antivirus Microsoft complete and MISC softwere Installation of sector 2 larkana",
-  "buyer": "National Highways & Motorway Police (NHMP)",
-  "score": 39,
+  "id": "EPADS-228807",
+  "title": "PROCUREMENT OF PRINTERS FOR PNSC VESSEL MV MULTAN (0% GST)",
+  "buyer": "Pakistan National Shipping Corporation (PNSC)",
+  "score": 35,
   "band": "Watch",
   "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Security & MSSP",
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
-  ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226905"
- },
- {
-  "id": "EPADS-227388",
-  "title": "Procurement of Kit under ALP-Project, Development of Multi Strain Probiotic Product & Its Assessment on Poultry Performance via Machine Learning (AS-0236), Animal Sciences Institute, NARC",
-  "buyer": "Animal Sciences Institute",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Quantica Analytics as a Service"
+   "Garaj Hardware Supply"
   ],
   "closes": "2026-12-07",
   "days": 3,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/227388"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228807"
  },
  {
-  "id": "EPADS-226995",
-  "title": "evo device portable wifi",
-  "buyer": "Pakistan Agriculture Research Council (PARC)",
-  "score": 39,
-  "band": "Watch",
+  "id": "EPADS-228003",
+  "title": "Repair of internet Device and cable",
+  "buyer": "Federal Public Service Commission (FPSC)",
+  "score": 33,
+  "band": "Low",
   "play": "monitor",
   "sbus": [
    "Connectivity"
   ],
   "products": [
-   "SD-WAN, Managed Wi-Fi & Office-in-a-Box"
+   "Corporate Mobile Plans & Group Data"
+  ],
+  "closes": "2026-12-05",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228003"
+ },
+ {
+  "id": "EPADS-228429",
+  "title": "Quotation for Laptop",
+  "buyer": "OGRA",
+  "score": 33,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
   ],
   "closes": "2026-12-07",
   "days": 3,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226995"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228429"
  },
  {
-  "id": "EPADS-226017",
-  "title": "Procurement of Biometric Devices",
-  "buyer": "State Bank of Pakistan (SBP)",
-  "score": 36,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/226017"
- },
- {
-  "id": "EPADS-225693",
-  "title": "127472 DESKTOP PC FOR MR SHEIKH ASIM BILAL, LEGAL DIV, LAHORE",
-  "buyer": "National Bank of Pakistan (NBP)",
-  "score": 33,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225693"
- },
- {
-  "id": "EPADS-227487",
-  "title": "Repair of Dahua 8-Channel NVR",
+  "id": "EPADS-228255",
+  "title": "Repair & Maintenance of Laptop and Computer",
   "buyer": "Federal Ombudsman offices",
-  "score": 33,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/227487"
- },
- {
-  "id": "EPADS-225702",
-  "title": "LAPTOP FOR MR SHEIKH ASIM BILAL , LEGAL WING LAHORE",
-  "buyer": "National Bank of Pakistan (NBP)",
-  "score": 31,
+  "score": 28,
   "band": "Low",
   "play": "monitor",
   "sbus": [
@@ -558,32 +337,15 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225702"
+  "closes": "2026-12-05",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228255"
  },
  {
-  "id": "EPADS-225807",
-  "title": "Procurement of SAP Sndbox",
-  "buyer": "Pakistan Education Endowment Fund: PEEF",
-  "score": 25,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225807"
- },
- {
-  "id": "EPADS-225972",
-  "title": "Quotation for Laptop",
-  "buyer": "OGRA",
-  "score": 25,
+  "id": "EPADS-228543",
+  "title": "Purchase of Multimedia Projector",
+  "buyer": "Public universities and boards",
+  "score": 28,
   "band": "Low",
   "play": "monitor",
   "sbus": [
@@ -592,8 +354,8 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-04",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/225972"
+  "closes": "2026-12-05",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228543"
  }
 ]
