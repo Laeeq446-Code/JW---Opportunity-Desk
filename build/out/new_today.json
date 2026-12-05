@@ -1,7 +1,41 @@
 [
  {
-  "id": "EPADS-229272",
-  "title": "Tender No. HR&A/KCZ/FURNITURE/ITEMS/004/2026 for Procurement of Furniture for Field Force Karachi Central Zone",
+  "id": "EPMS-81518",
+  "title": "Hiring of Transportation Services for Carriage of Single-Phase AMI Smart Energy Meters from LESCO Shalimar Store, Lahore to Designated Stores of PESCO",
+  "buyer": "Power Division",
+  "score": 58,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "M2M Connectivity"
+  ],
+  "closes": "2026-12-07",
+  "days": 1,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081518E"
+ },
+ {
+  "id": "EPMS-81630",
+  "title": "Procurement of Mobile Registration Tablets with Allied Accessories",
+  "buyer": "NADRA",
+  "score": 57,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-21",
+  "days": 15,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081630E"
+ },
+ {
+  "id": "EPMS-81858",
+  "title": "Procurement of AC Split 1.5 Ton for Field Force Karachi Central Zone",
   "buyer": "State Life Insurance Corporation",
   "score": 56,
   "band": "Qualify",
@@ -13,58 +47,24 @@
    "Workforce & Digital Business Tools"
   ],
   "closes": "2026-12-15",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/229272"
+  "days": 9,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081858E"
  },
  {
-  "id": "EPADS-207468",
-  "title": "Hiring of th Firm for Google Workspace Services",
-  "buyer": "Trade Development Authority (TDAP)",
-  "score": 54,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
-  ],
-  "closes": "2026-12-16",
-  "days": 11,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/207468"
- },
- {
-  "id": "EPMS-81389",
-  "title": "Invitation to E-Bid for Procurement of I.T Accessories PTV News Islamabad",
-  "buyer": "Ministry of Information & Broadcasting",
-  "score": 41,
+  "id": "EPMS-80898",
+  "title": "Campus LAN Access and Core Switches (SDN Ready) Support and Services.",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 46,
   "band": "Watch",
-  "play": "partner",
+  "play": "lead",
   "sbus": [
-   "Enterprise"
+   "Connectivity"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "Managed Network, NOCaaS & Professional Services"
   ],
-  "closes": "2026-12-05",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081389E"
- },
- {
-  "id": "EPADS-186624",
-  "title": "(Tender#52) M&R of F-14 & F-35 Quarters at OTP Colony FESCO Faisalabad",
-  "buyer": "FESCO",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Quantica Messaging (Bulk SMS/Voice, USSD, Boost)"
-  ],
-  "closes": "2026-12-18",
-  "days": 13,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/186624"
+  "closes": "2026-12-07",
+  "days": 1,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080898E"
  }
 ]
