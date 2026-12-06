@@ -1,60 +1,44 @@
 [
  {
-  "id": "EPMS-81518",
-  "title": "Hiring of Transportation Services for Carriage of Single-Phase AMI Smart Energy Meters from LESCO Shalimar Store, Lahore to Designated Stores of PESCO",
-  "buyer": "Power Division",
-  "score": 58,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "M2M Connectivity"
-  ],
-  "closes": "2026-12-07",
-  "days": 1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081518E"
- },
- {
-  "id": "EPMS-81630",
-  "title": "Procurement of Mobile Registration Tablets with Allied Accessories",
-  "buyer": "NADRA",
-  "score": 57,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-21",
-  "days": 15,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081630E"
- },
- {
-  "id": "EPMS-81858",
-  "title": "Procurement of AC Split 1.5 Ton for Field Force Karachi Central Zone",
-  "buyer": "State Life Insurance Corporation",
-  "score": 56,
-  "band": "Qualify",
+  "id": "EPADS-228534",
+  "title": "Procurement of Health Insurance Facility (Hospitalization) For FMU Employees",
+  "buyer": "Financial Monitoring Unit (FMU)",
+  "score": 65,
+  "band": "Pursue",
   "play": "lead",
   "sbus": [
+   "Financial"
+  ],
+  "products": [
+   "Embedded Life & Health Insurance (FikrFree, partners)",
+   "JazzSure General Insurance & Bonds"
+  ],
+  "closes": "2026-12-16",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/228534"
+ },
+ {
+  "id": "EPMS-81849",
+  "title": "Rate Running Contract for Repair/ Rewinding of Electric transformers, repair, maintenance of SCADA system & providing installation of different electrical components, LT cables and SPD devices for all tube wells in Islamabad for the year of 2026-27",
+  "buyer": "Capital Development Authority (CDA)",
+  "score": 63,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Workforce & Digital Business Tools"
+   "Quantica Infinity IoT Platform & LoRaWAN"
   ],
-  "closes": "2026-12-15",
-  "days": 9,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081858E"
+  "closes": "2026-12-18",
+  "days": 12,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081849E"
  },
  {
-  "id": "EPMS-80898",
-  "title": "Campus LAN Access and Core Switches (SDN Ready) Support and Services.",
+  "id": "EPMS-80905",
+  "title": "CISCO ISE AAA LICENSING AND SUPPORT RENEWAL",
   "buyer": "National Bank of Pakistan (NBP)",
-  "score": 46,
+  "score": 44,
   "band": "Watch",
   "play": "lead",
   "sbus": [
@@ -65,6 +49,6 @@
   ],
   "closes": "2026-12-07",
   "days": 1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080898E"
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080905E"
  }
 ]
