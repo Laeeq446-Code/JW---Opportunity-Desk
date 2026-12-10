@@ -3,28 +3,28 @@
   "EPADS": {
    "name": "EPADS 2.0 federal e-procurement",
    "url": "https://epads.gov.pk",
-   "pulled": "2026-12-09T16:45:06.000Z",
-   "rows": 1373,
+   "pulled": "2026-12-10T18:12:37.000Z",
+   "rows": 1374,
    "note": "Every open federal procurement on the public board (10 listing pages)."
   },
   "EPMS": {
    "name": "PPRA EPMS active tenders",
    "url": "https://epms.ppra.gov.pk/public/tenders/active-tenders",
-   "pulled": "2026-12-09T16:46:38.000Z",
-   "rows": 2184,
+   "pulled": "2026-12-10T18:14:08.000Z",
+   "rows": 2288,
    "note": "Every active federal tender notice on the PPRA board (38 listing pages)."
   },
   "WB": {
    "name": "World Bank procurement notices API (Pakistan)",
    "url": "https://search.worldbank.org/api/v2/procnotices?format=json&project_ctry_name_exact=Pakistan",
-   "pulled": "2026-12-09T16:46:45.000Z",
-   "rows": 20,
+   "pulled": "2026-12-10T18:14:16.000Z",
+   "rows": 19,
    "note": "Last 600 Pakistan notices read; open ones kept, ICT-related closed ones kept as history."
   },
   "PITB": {
    "name": "Punjab Information Technology Board (PITB) tender notices",
    "url": "https://pitb.gov.pk/tendernotices",
-   "pulled": "2026-12-09T16:46:51.000Z",
+   "pulled": "2026-12-10T18:14:21.000Z",
    "rows": 12,
    "note": "470 notices read back to 2023-11-03; closed ones kept as history."
   },
@@ -36,24 +36,24 @@
    "note": "Federal tenders captured by the earlier Tender Desk scans. Used for demand history and renewal timing only."
   }
  },
- "dups_removed": 482,
+ "dups_removed": 487,
  "scan": {
-  "at": "2026-12-09T16:44:30.000Z",
+  "at": "2026-12-10T18:12:03.000Z",
   "sources": {
    "epads": {
     "ok": true,
-    "rows": 1373,
+    "rows": 1374,
     "secs": 35
    },
    "epms": {
     "ok": true,
-    "rows": 2184,
-    "secs": 92
+    "rows": 2288,
+    "secs": 91
    },
    "wb": {
     "ok": true,
-    "rows": 20,
-    "secs": 8
+    "rows": 19,
+    "secs": 7
    },
    "pitb": {
     "ok": true,
@@ -62,12 +62,12 @@
    },
    "news": {
     "ok": true,
-    "rows": 352,
-    "secs": 18
+    "rows": 366,
+    "secs": 19
    }
   }
  },
- "today": "2026-12-09",
- "open_total": 3107,
+ "today": "2026-12-10",
+ "open_total": 3206,
  "hist_total": 3894
 }
