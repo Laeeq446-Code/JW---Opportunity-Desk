@@ -3,29 +3,29 @@
   "EPADS": {
    "name": "EPADS 2.0 federal e-procurement",
    "url": "https://epads.gov.pk",
-   "pulled": "2026-12-10T18:12:37.000Z",
-   "rows": 1374,
+   "pulled": "2026-12-11T19:35:23.000Z",
+   "rows": 1399,
    "note": "Every open federal procurement on the public board (10 listing pages)."
   },
   "EPMS": {
    "name": "PPRA EPMS active tenders",
    "url": "https://epms.ppra.gov.pk/public/tenders/active-tenders",
-   "pulled": "2026-12-10T18:14:08.000Z",
-   "rows": 2288,
+   "pulled": "2026-12-11T19:36:53.000Z",
+   "rows": 2145,
    "note": "Every active federal tender notice on the PPRA board (38 listing pages)."
   },
   "WB": {
    "name": "World Bank procurement notices API (Pakistan)",
    "url": "https://search.worldbank.org/api/v2/procnotices?format=json&project_ctry_name_exact=Pakistan",
-   "pulled": "2026-12-10T18:14:16.000Z",
-   "rows": 19,
+   "pulled": "2026-12-11T19:37:00.000Z",
+   "rows": 18,
    "note": "Last 600 Pakistan notices read; open ones kept, ICT-related closed ones kept as history."
   },
   "PITB": {
    "name": "Punjab Information Technology Board (PITB) tender notices",
    "url": "https://pitb.gov.pk/tendernotices",
    "pulled": "2026-12-10T18:14:21.000Z",
-   "rows": 12,
+   "rows": 8,
    "note": "470 notices read back to 2023-11-03; closed ones kept as history."
   },
   "EPMS-H": {
@@ -36,38 +36,38 @@
    "note": "Federal tenders captured by the earlier Tender Desk scans. Used for demand history and renewal timing only."
   }
  },
- "dups_removed": 487,
+ "dups_removed": 510,
  "scan": {
-  "at": "2026-12-10T18:12:03.000Z",
+  "at": "2026-12-11T19:34:47.000Z",
   "sources": {
    "epads": {
     "ok": true,
-    "rows": 1374,
-    "secs": 35
+    "rows": 1399,
+    "secs": 36
    },
    "epms": {
     "ok": true,
-    "rows": 2288,
-    "secs": 91
+    "rows": 2145,
+    "secs": 90
    },
    "wb": {
     "ok": true,
-    "rows": 19,
+    "rows": 18,
     "secs": 7
    },
    "pitb": {
-    "ok": true,
-    "rows": 470,
-    "secs": 6
+    "ok": false,
+    "error": "HTTPSConnectionPool(host='pitb.gov.pk', port=443): Max retries exceeded with url: /tendernotices (Caused by ConnectTimeoutError(<HTTPSConnection(host='pitb.gov.pk', port=443) at 0x7233c8dace90>, 'Connection to pitb.gov.pk timed out. (connect timeout=60)'))",
+    "secs": 60
    },
    "news": {
     "ok": true,
-    "rows": 366,
+    "rows": 372,
     "secs": 19
    }
   }
  },
- "today": "2026-12-10",
- "open_total": 3206,
- "hist_total": 3894
+ "today": "2026-12-12",
+ "open_total": 3060,
+ "hist_total": 3900
 }
