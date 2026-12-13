@@ -1,9 +1,46 @@
 [
  {
-  "id": "EPADS-239550",
-  "title": "Hiring of Consulting Firm for Comprehensive Operational Review and Formulation of a Strategic Digital Transformation Plan for CDNS",
-  "buyer": "National Savings (CDNS)",
-  "score": 64,
+  "id": "EPMS-82391",
+  "title": "PROCUREMENT OF NBP WEBSITE HOSTING & DDOS PROTECTION SERVICES",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 74,
+  "band": "Pursue",
+  "play": "lead",
+  "sbus": [
+   "Enterprise",
+   "Connectivity"
+  ],
+  "products": [
+   "Business Internet (DIA) & Hosting",
+   "Garaj Sovereign Cloud (IaaS, Storage, DBaaS)",
+   "Garaj Security & MSSP"
+  ],
+  "closes": "2026-12-21",
+  "days": 8,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082391E"
+ },
+ {
+  "id": "EPADS-89377",
+  "title": "Construction of SECP Head Office Building Mauve Area G-11 Islamabad (Package -3 HVAC, BMS & Fire Fighting Works)",
+  "buyer": "Securities & Exchange Commission (SECP)",
+  "score": 57,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2027-01-12",
+  "days": 30,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/89377"
+ },
+ {
+  "id": "EPADS-239937",
+  "title": "Security first Modernization & AI Enablement of National E-Office System",
+  "buyer": "National Information Technology Board (NITB)",
+  "score": 55,
   "band": "Qualify",
   "play": "partner",
   "sbus": [
@@ -12,117 +49,33 @@
   "products": [
    "Garaj System Integration, DevOps & Managed Services"
   ],
-  "closes": "2026-12-29",
-  "days": 17,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/239550"
- },
- {
-  "id": "EPADS-237684",
-  "title": "Tender No. P-95/2026 Procurement of Laser Jet Network Printers & ADF Scanners",
-  "buyer": "Pakistan Revenue Automation (PRAL)",
-  "score": 63,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-22",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/237684"
- },
- {
-  "id": "EPMS-82031",
-  "title": "INVITATION TO BID FOR SLA FOR MAINTENANCE OF CORE SWITCHES FOR IT DATA CENTER HQPAA, KARACHI FOR A PERIOD OF ONE YEAR) (P222525) IT NO. HQPAA/2405/046/XXIT",
-  "buyer": "Pakistan Airports Authority / CAA",
-  "score": 61,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Connectivity"
-  ],
-  "products": [
-   "Managed Network, NOCaaS & Professional Services"
-  ],
-  "closes": "2026-12-21",
-  "days": 9,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082031E"
- },
- {
-  "id": "PITB-2086acb2",
-  "title": "PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS-18)",
-  "buyer": "Punjab Information Technology Board (PITB)",
-  "score": 61,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
   "closes": "2026-12-28",
-  "days": 16,
-  "u": "https://pitb.gov.pk/system/files?file=BD_ITOPS_18_Published_1.pdf"
+  "days": 15,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/239937"
  },
  {
-  "id": "EPADS-234693",
-  "title": "MM-65 Procurement of 04 Nos. Desktop Computers for Power Data Centre (PDC) PESCO",
-  "buyer": "PESCO",
-  "score": 60,
+  "id": "EPADS-239985",
+  "title": "Procurement of Laptops & Printers for TDAP Helpdesks",
+  "buyer": "Trade Development Authority (TDAP)",
+  "score": 52,
   "band": "Qualify",
   "play": "partner",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "Garaj Hardware Supply",
+   "Garaj System Integration, DevOps & Managed Services"
   ],
-  "closes": "2026-12-22",
+  "closes": "2026-12-23",
   "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/234693"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/239985"
  },
  {
-  "id": "EPADS-235509",
-  "title": "Procurement of Repair and Maintenance Services for IT Equipment during Fisical Year 2026–2027",
-  "buyer": "Federal Board of Revenue (FBR)",
-  "score": 55,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-22",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/235509"
- },
- {
-  "id": "EPADS-239715",
-  "title": "PROCUREMENT OF 12 x BODY-WORN CAMERA SYSTEMS",
-  "buyer": "Military Lands & Cantonment Department",
-  "score": 51,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-12-30",
-  "days": 18,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/239715"
- },
- {
-  "id": "EPMS-82210",
-  "title": "Re-Tender Procurement of Office/Classroom IT Items for- NUST Inst of Nursing NSHS NUST ISLAMABAD",
-  "buyer": "NUST",
-  "score": 51,
+  "id": "EPMS-82169",
+  "title": "(131/27) Procurement of Different IT Equipment",
+  "buyer": "Power Division",
+  "score": 52,
   "band": "Qualify",
   "play": "partner",
   "sbus": [
@@ -132,41 +85,7 @@
    "Garaj Hardware Supply"
   ],
   "closes": "2026-12-21",
-  "days": 9,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082210E"
- },
- {
-  "id": "EPADS-238026",
-  "title": "Requirement of 24 SFP ports L2 managed switch",
-  "buyer": "Pakistan Software Export Board (PSEB)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Connectivity"
-  ],
-  "products": [
-   "Managed Network, NOCaaS & Professional Services"
-  ],
-  "closes": "2026-12-14",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/238026"
- },
- {
-  "id": "EPADS-236748",
-  "title": "Supply of Laptops and IT Related Accessories",
-  "buyer": "National Police Foundation",
-  "score": 38,
-  "band": "Watch",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-17",
-  "days": 5,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/236748"
+  "days": 8,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082169E"
  }
 ]
