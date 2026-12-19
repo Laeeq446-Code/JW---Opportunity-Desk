@@ -1,104 +1,19 @@
 [
  {
-  "id": "EPMS-82829",
-  "title": "Cybersecurity Solutions, Tools, Subscriptions and Managed Security Services",
-  "buyer": "Public Procurement Regulatory Authority (PPRA) Public Procurement Regulatory Authority",
-  "score": 60,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-28",
-  "days": 9,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082829E"
- },
- {
-  "id": "EPMS-81904",
-  "title": "Procurement of High-End Workstation and VR Headset & LED Display",
-  "buyer": "Power Division",
-  "score": 58,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-28",
-  "days": 9,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081904E"
- },
- {
-  "id": "EPMS-82667",
-  "title": "PVC CARDS & CONSUMABLE MATERIALS FOR FARGO HDP 5000 AND SEAORY S28 PRINTERs",
-  "buyer": "Higher Education Commission (HEC)",
-  "score": 52,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-05",
-  "days": 17,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082667E"
- },
- {
-  "id": "EPADS-250878",
-  "title": "ITD-QT2-Procurement of Zoom Pro Licenses/2026-27",
-  "buyer": "Supreme Court of Pakistan",
-  "score": 38,
+  "id": "EPADS-240099",
+  "title": "Internet Devices Recharge of SSP Office, Accounts Office And LHQ Admn Branch Office For The Month of November-2026",
+  "buyer": "National Highways & Motorway Police (NHMP)",
+  "score": 39,
   "band": "Watch",
   "play": "monitor",
   "sbus": [
-   "Enterprise"
+   "Connectivity"
   ],
   "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
+   "Corporate Mobile Plans & Group Data"
   ],
-  "closes": "2026-12-21",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/250878"
- },
- {
-  "id": "EPADS-249342",
-  "title": "Supply & Installation of 3KW solar power system(hybrid) with DB Panel & Requisite works at NBP Muslim BaghBranch.The Inverter/UPS & batteries for CCTV were already installed, only solar panels,iron structure,DB Panel,power cable accessories required.",
-  "buyer": "National Bank of Pakistan (NBP)",
-  "score": 34,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-12-19",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/249342"
- },
- {
-  "id": "EPADS-213348",
-  "title": "Purchase of IT Equipments",
-  "buyer": "Establishment Division-Islamabad",
-  "score": 23,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-19",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/213348"
+  "closes": "2026-12-20",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/240099"
  }
 ]
