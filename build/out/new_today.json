@@ -1,27 +1,10 @@
 [
  {
-  "id": "EPMS-82847",
-  "title": "procurement of Enhancement of Ransomware Protected Backup Capacity for Existing CyberSense Vault Solution",
-  "buyer": "NADRA",
-  "score": 72,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-28",
-  "days": 8,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082847E"
- },
- {
-  "id": "EPMS-82935",
-  "title": "LET/080/26 (Rugged Laptops)",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 46,
-  "band": "Watch",
+  "id": "EPMS-82561",
+  "title": "Purchase of Laptops, Printers, Toners & IT Equipments FY 2026 2027",
+  "buyer": "Government of Punjab (other)",
+  "score": 60,
+  "band": "Qualify",
   "play": "partner",
   "sbus": [
    "Enterprise"
@@ -29,8 +12,8 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-29",
-  "days": 9,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082935E"
+  "closes": "2026-12-28",
+  "days": 8,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082561E"
  }
 ]
