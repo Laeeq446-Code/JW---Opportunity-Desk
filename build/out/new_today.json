@@ -1,19 +1,36 @@
 [
  {
-  "id": "EPADS-240099",
-  "title": "Internet Devices Recharge of SSP Office, Accounts Office And LHQ Admn Branch Office For The Month of November-2026",
-  "buyer": "National Highways & Motorway Police (NHMP)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
+  "id": "EPMS-82847",
+  "title": "procurement of Enhancement of Ransomware Protected Backup Capacity for Existing CyberSense Vault Solution",
+  "buyer": "NADRA",
+  "score": 72,
+  "band": "Pursue",
+  "play": "lead",
   "sbus": [
-   "Connectivity"
+   "Enterprise"
   ],
   "products": [
-   "Corporate Mobile Plans & Group Data"
+   "Garaj Security & MSSP"
   ],
-  "closes": "2026-12-20",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/240099"
+  "closes": "2026-12-28",
+  "days": 8,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082847E"
+ },
+ {
+  "id": "EPMS-82935",
+  "title": "LET/080/26 (Rugged Laptops)",
+  "buyer": "Sui Northern Gas (SNGPL)",
+  "score": 46,
+  "band": "Watch",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-29",
+  "days": 9,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082935E"
  }
 ]
