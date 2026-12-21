@@ -1,8 +1,61 @@
 [
  {
-  "id": "EPMS-82561",
-  "title": "Purchase of Laptops, Printers, Toners & IT Equipments FY 2026 2027",
-  "buyer": "Government of Punjab (other)",
+  "id": "EPADS-250494",
+  "title": "Tender No. P-104/2026 Supply and Implementation of WEB Application and API Protection (WAAP Solution) including Load Balancer",
+  "buyer": "Pakistan Revenue Automation (PRAL)",
+  "score": 80,
+  "band": "Pursue",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services",
+   "Garaj Security & MSSP"
+  ],
+  "closes": "2026-12-31",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/250494"
+ },
+ {
+  "id": "EPADS-165201",
+  "title": "Re-location / Re-habilitation (Permanent) of NTC OFC Network sections damaged during Project of Remodeling of Main Boulevard Gulberg from Liberty Chowk to Kalma Chowk and Upgradation of Walton Road, Lahore by PCBDDA",
+  "buyer": "National Telecommunication Corporation (NTC)",
+  "score": 77,
+  "band": "Pursue",
+  "play": "lead",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Business Data: MPLS, IP VPN, Leased Lines & Dark Fibre"
+  ],
+  "closes": "2027-01-18",
+  "days": 28,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/165201"
+ },
+ {
+  "id": "EPMS-82067",
+  "title": "NCB-305 Proc: of Supply, Installation, Testing & Commissioning of Asset Performance Management System (APMS) on revised PPMC spec No.PPMC-DS-01:2026 & its Configuration & Interfacing with AMI system as per SoR (Rs.1,558 M) incl: 18% GST & 16% PST",
+  "buyer": "IESCO",
+  "score": 64,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Quantica Infinity IoT Platform & LoRaWAN",
+   "M2M Connectivity"
+  ],
+  "closes": "2026-12-30",
+  "days": 9,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082067E"
+ },
+ {
+  "id": "EPADS-251961",
+  "title": "Procurement of maintenance & Support Services for Blade chassis (MX7000) & SAN Storage (Unity XT480) infrastructure for next three (03) Years (NADRA-HQ-RFB-145/2026)",
+  "buyer": "NADRA",
   "score": 60,
   "band": "Qualify",
   "play": "partner",
@@ -12,8 +65,302 @@
   "products": [
    "Garaj Hardware Supply"
   ],
+  "closes": "2027-01-04",
+  "days": 14,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/251961"
+ },
+ {
+  "id": "EPMS-81909",
+  "title": "Integration of Online Payment Services",
+  "buyer": "National Information Technology Board (NITB)",
+  "score": 60,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Financial"
+  ],
+  "products": [
+   "JazzCash Payment Gateway",
+   "JazzCash Collections & Bill Payments"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081909E"
+ },
+ {
+  "id": "EPMS-82295",
+  "title": "Procurement of Static Energy Meter Single Phase AMI",
+  "buyer": "Power Division",
+  "score": 58,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "M2M Connectivity"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082295E"
+ },
+ {
+  "id": "EPMS-82021",
+  "title": "INVITATION TO BID FOR SLA FOR MAINTENANCE OF HYPER-CONVERGED INFRASTRUCTURE (HCI) AT THE HQPAA IT DATA CENTER FOR A PERIOD OF ONE YEAR. (P222576) IT NO. HQPAA/2405/132/XXIT",
+  "buyer": "Pakistan Airports Authority / CAA",
+  "score": 53,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082021E"
+ },
+ {
+  "id": "EPMS-82025",
+  "title": "INVITATION TO BID FOR SLA/OEM SUPPORT RENEWAL FOR FORTINET FIREWALL INSTALLED AT AIIAP, LAHORE AND BKIAP, PESHAWAR FOR A PERIOD OF TWO (02) YEARS. (P222555) IT NO. HQPAA/2405/067/XXIT",
+  "buyer": "Pakistan Airports Authority / CAA",
+  "score": 53,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Security & MSSP"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082025E"
+ },
+ {
+  "id": "EPMS-82393",
+  "title": "Procurement of Body-Worn Cameras along with Backend Computer Workstation",
+  "buyer": "Defence procurement directorates",
+  "score": 44,
+  "band": "Watch",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City",
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082393E"
+ },
+ {
+  "id": "EPADS-250482",
+  "title": "48-Port Layer 2 Managed switch along with SFP module",
+  "buyer": "Zarai Taraqiati Bank (ZTBL)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Managed Network, NOCaaS & Professional Services"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/250482"
+ },
+ {
+  "id": "EPADS-251883",
+  "title": "Procurement of Artificial Intelligence (AI) Tools' Licenses for day to day Operations",
+  "buyer": "Ministry of IT & Telecom (MoITT)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Quantica Analytics as a Service",
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/251883"
+ },
+ {
+  "id": "EPADS-251571",
+  "title": "Supply of Networking Cable CAT-6 for Power House CCTV Camera System",
+  "buyer": "WAPDA",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise",
+   "Connectivity"
+  ],
+  "products": [
+   "IoT Solutions & Smart City",
+   "Managed Network, NOCaaS & Professional Services"
+  ],
+  "closes": "2026-12-23",
+  "days": 2,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/251571"
+ },
+ {
+  "id": "EPADS-252204",
+  "title": "Local purchase of I.T Items (03)",
+  "buyer": "Shaikh Zayed Postgraduate Medical Institute (SZPGMI), Lahore",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
   "closes": "2026-12-28",
-  "days": 8,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082561E"
+  "days": 7,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/252204"
+ },
+ {
+  "id": "EPADS-252462",
+  "title": "Local purchase of I.T Items",
+  "buyer": "Shaikh Zayed Hospital, Lahore",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-28",
+  "days": 7,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/252462"
+ },
+ {
+  "id": "EPADS-251880",
+  "title": "Procurement of CCTV Cameras at CIBG-1st Floor Head Office Karachi.",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 38,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/251880"
+ },
+ {
+  "id": "EPADS-249429",
+  "title": "Tablet For Field Force",
+  "buyer": "State Life Insurance Corporation",
+  "score": 36,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Workforce & Digital Business Tools"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/249429"
+ },
+ {
+  "id": "EPADS-249915",
+  "title": "Procurement of Distilled Water for Battery Banks (PABX) Wapda House Lahore",
+  "buyer": "WAPDA",
+  "score": 33,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Business Telephony & Contact Centre"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/249915"
+ },
+ {
+  "id": "EPMS-82438",
+  "title": "Supply, Installation, Configuration and Commissioning of Enterprise-Grade All-Flash Storage Solution",
+  "buyer": "Public Procurement Regulatory Authority (PPRA) Public Procurement Regulatory Authority",
+  "score": 33,
+  "band": "Low",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-21",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082438E"
+ },
+ {
+  "id": "EPADS-251925",
+  "title": "PROCUREMENT OF COMPUTER ITEMS FOR PNSC BUILDING",
+  "buyer": "PAKISTAN NATIONAL SHIPPING CORPORATION",
+  "score": 28,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/251925"
+ },
+ {
+  "id": "EPADS-252627",
+  "title": "Repair of 09 Computers with installation of different parts",
+  "buyer": "Federal Service Tribunal: FST - Islamabad",
+  "score": 25,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/252627"
+ },
+ {
+  "id": "EPADS-252168",
+  "title": "Provision & installation of Workstation (woodwork)",
+  "buyer": "Central Power Purchasing Agency (CPPA)",
+  "score": 23,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-22",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/252168"
  }
 ]
