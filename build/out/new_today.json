@@ -1,56 +1,20 @@
 [
  {
-  "id": "EPADS-256041",
-  "title": "Procurement of Next Generation (NG) Firewall for E-Office VPN and existing network connectivity including cyber security features, with three years support and Services",
-  "buyer": "GEPCO",
-  "score": 78,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Enterprise",
-   "Connectivity"
-  ],
-  "products": [
-   "Garaj Security & MSSP",
-   "Business Data: MPLS, IP VPN, Leased Lines & Dark Fibre",
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
-  "closes": "2027-01-13",
-  "days": 19,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/256041"
- },
- {
-  "id": "EPADS-257503",
-  "title": "FCS/MDR/TE/060/26",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 56,
-  "band": "Qualify",
-  "play": "lead",
+  "id": "EPADS-259576",
+  "title": "PROCUREMENT OF LAPTOP CORE i7 OR ULTRA 7 (LATEST GENERATION PROCESSOR) OR EQUIVALENT FOR IT CONSULTANT, MIS DEPARTMENT",
+  "buyer": "Port authorities (KPT, PQA, GPA)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Security & MSSP"
+   "Garaj System Integration, DevOps & Managed Services",
+   "Garaj Hardware Supply"
   ],
-  "closes": "2027-01-04",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/257503"
- },
- {
-  "id": "EPMS-82741",
-  "title": "“PROCUREMENT OF GROUP LIFE ASSURANCE COVERAGE FOR EMPLOYEES OF ISLAMABAD CLUB",
-  "buyer": "Islamabad Club Procurement Department",
-  "score": 44,
-  "band": "Watch",
-  "play": "lead",
-  "sbus": [
-   "Financial"
-  ],
-  "products": [
-   "Embedded Life & Health Insurance (FikrFree, partners)"
-  ],
-  "closes": "2026-12-26",
-  "days": 1,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082741E"
+  "closes": "2026-12-28",
+  "days": 3,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/259576"
  }
 ]
