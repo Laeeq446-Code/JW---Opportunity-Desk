@@ -1,20 +1,155 @@
 [
  {
-  "id": "EPADS-259576",
-  "title": "PROCUREMENT OF LAPTOP CORE i7 OR ULTRA 7 (LATEST GENERATION PROCESSOR) OR EQUIVALENT FOR IT CONSULTANT, MIS DEPARTMENT",
-  "buyer": "Port authorities (KPT, PQA, GPA)",
+  "id": "EPADS-243873",
+  "title": "1CF/0602-B-I/2026 M.S Hinges, expanded metal, wifi lock etc. 06 items",
+  "buyer": "Pakistan Railways",
+  "score": 65,
+  "band": "Pursue",
+  "play": "lead",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "SD-WAN, Managed Wi-Fi & Office-in-a-Box"
+  ],
+  "closes": "2027-01-11",
+  "days": 16,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/243873"
+ },
+ {
+  "id": "PITB-cbdb758e",
+  "title": "Corrigendum - PROCUREMENT OF IT HARDWARE / IT EQUIPMENT ON TURNKEY BASIS FOR A PROJECT IMPLEMENTED BY PITB (ITOPS - 18)",
+  "buyer": "Punjab Information Technology Board (PITB)",
+  "score": 58,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2027-01-05",
+  "days": 10,
+  "u": "https://pitb.gov.pk/system/files?file=BD_ITOPS_18_Published_Corri.pdf"
+ },
+ {
+  "id": "EPMS-82913",
+  "title": "PURCHASE AND UPGRADATION OF CCTV CAMERAS WITH COMPLETE ALLIED EQUIPMENTS AND INSTALLATION",
+  "buyer": "Sui Northern Gas (SNGPL)",
+  "score": 57,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2027-01-21",
+  "days": 26,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082913E"
+ },
+ {
+  "id": "EPMS-83215",
+  "title": "Supply, Installation and Testing of LAN Cabling at PLPA HQ",
+  "buyer": "Ministry of Interior",
+  "score": 53,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Managed Network, NOCaaS & Professional Services"
+  ],
+  "closes": "2026-12-26",
+  "days": 0,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083215E"
+ },
+ {
+  "id": "EPADS-260110",
+  "title": "Procurement of Networking Accessories II.",
+  "buyer": "Commission of Inquiry on Enforced Disappearances (CoIED)",
   "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Managed Network, NOCaaS & Professional Services"
+  ],
+  "closes": "2027-01-04",
+  "days": 9,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260110"
+ },
+ {
+  "id": "EPADS-260104",
+  "title": "Procurement of Networking Accessories.",
+  "buyer": "Commission of Inquiry on Enforced Disappearances (CoIED)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Connectivity"
+  ],
+  "products": [
+   "Managed Network, NOCaaS & Professional Services"
+  ],
+  "closes": "2027-01-04",
+  "days": 9,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260104"
+ },
+ {
+  "id": "EPADS-259915",
+  "title": "Repair, Servicing and Maintenance of NVR-Based CCTV Camera System Installed at MoST",
+  "buyer": "Ministry of Science and Technology",
+  "score": 37,
   "band": "Watch",
   "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj System Integration, DevOps & Managed Services",
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-26",
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/259915"
+ },
+ {
+  "id": "EPADS-260080",
+  "title": "Smart Tablets",
+  "buyer": "State Life Insurance Corporation",
+  "score": 33,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-28",
-  "days": 3,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/259576"
+  "closes": "2026-12-26",
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260080"
+ },
+ {
+  "id": "EPADS-259876",
+  "title": "Purchase of IT Equipment",
+  "buyer": "Trade Development Authority (TDAP)",
+  "score": 25,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Hardware Supply"
+  ],
+  "closes": "2026-12-26",
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/259876"
  }
 ]
