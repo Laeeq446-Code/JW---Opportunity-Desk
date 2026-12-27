@@ -1,36 +1,172 @@
 [
  {
-  "id": "EPADS-260137",
-  "title": "Installation of Networking Infrastructure (Ducting , Cable Laying , Rack and Switch Installation . Including Testing and Configuration )",
-  "buyer": "Commission of Inquiry on Enforced Disappearances (CoIED)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
+  "id": "EPADS-260239",
+  "title": "(T#3/2027) Carriage & erection of HT/LT PC Spun Hollow Poles 31, 36 & 45 feet from both Designated & Non-Designated PC Pole Plants for HT/LT DOP/ELR, SDGs/SAP, Village Electrification & Deposit works under the jurisdiction of District Jhang.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
   "sbus": [
-   "Connectivity"
+   "Enterprise"
   ],
   "products": [
-   "Managed Network, NOCaaS & Professional Services"
+   "Garaj System Integration, DevOps & Managed Services"
   ],
-  "closes": "2027-01-04",
-  "days": 9,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/260137"
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260239"
  },
  {
-  "id": "EPADS-260179",
-  "title": "Computers Hardware",
-  "buyer": "Airports Security Force (ASF)",
-  "score": 28,
-  "band": "Low",
+  "id": "EPADS-260245",
+  "title": "(T#5/2027) Carriage & erection of HT/LT PC Spun Hollow Poles 31, 36 & 45 feet from both Designated & Non-Designated PC Pole Plants for HT/LT DOP/ELR, SDGs/SAP, Village Electrification & Deposit works under the jurisdiction of District Khushab.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260245"
+ },
+ {
+  "id": "EPADS-260233",
+  "title": "(T#2/2027) Carriage & erection of HT/LT PC Spun Hollow Poles 31, 36 & 45 feet from both Designated & Non-Designated PC Pole Plants for HT/LT DOP/ELR, SDGs/SAP, Village Electrification & Deposit works under the jurisdiction of 2nd Circle FESCO Fsd.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260233"
+ },
+ {
+  "id": "EPADS-260278",
+  "title": "(T#10/2027) Stringing of HT/LT Line for Village Electrification, SDGs/SAP schemes & Deposit Works under the jurisdiction of District Khushab.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260278"
+ },
+ {
+  "id": "EPADS-260242",
+  "title": "(T#4/2027) Carriage & erection of HT/LT PC Spun Hollow Poles 31, 36 & 45 feet from both Designated & Non-Designated PC Pole Plants for HT/LT DOP/ELR, SDGs/SAP, Village Electrification & Deposit works under the jurisdiction of District T.T.Singh.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260242"
+ },
+ {
+  "id": "EPADS-260254",
+  "title": "(T#8/2027) Stringing of HT/LT Line for Village Electrification, SDGs/SAP schemes & Deposit Works under the jurisdiction of 1st Circle FESCO Faisalabad.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260254"
+ },
+ {
+  "id": "EPADS-260230",
+  "title": "(T#1/2027) Carriage & erection of HT/LT PC Spun Hollow Poles 31, 36 & 45 feet from both Designated & Non-Designated PC Pole Plants for HT/LT DOP/ELR, SDGs/SAP, Village Electrification & Deposit works under the jurisdiction of 1st Circle FESCO Fsd.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260230"
+ },
+ {
+  "id": "EPADS-260275",
+  "title": "(T#9/2027) Stringing of HT/LT Line for Village Electrification, SDGs/SAP schemes & Deposit Works under the jurisdiction of District Sargodha.",
+  "buyer": "FESCO",
+  "score": 52,
+  "band": "Qualify",
+  "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-06",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260275"
+ },
+ {
+  "id": "EPADS-260317",
+  "title": "Trophy & Shields for Field Force",
+  "buyer": "State Life Insurance Corporation",
+  "score": 39,
+  "band": "Watch",
   "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Hardware Supply"
+   "Workforce & Digital Business Tools"
   ],
-  "closes": "2026-12-26",
+  "closes": "2026-12-27",
   "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/260179"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260317"
+ },
+ {
+  "id": "EPADS-260320",
+  "title": "Procurement of Battery for Walkie Talkie Sets Motorola DP1400 7.2V",
+  "buyer": "Port authorities (KPT, PQA, GPA)",
+  "score": 39,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2027-01-07",
+  "days": 11,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260320"
  }
 ]
