@@ -1,133 +1,97 @@
 [
  {
-  "id": "EPMS-FW0000083591",
-  "title": "PRE-QUALIFICATION OF VENDORS FOR THE PROVISIONING OF LAST MILE MEDIA SERVICES THROUGH OPEN FRAMEWORK AGREEMENT",
-  "buyer": "Ministry of IT & Telecom (MoITT)",
-  "score": 78,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Connectivity"
-  ],
-  "products": [
-   "Business Data: MPLS, IP VPN, Leased Lines & Dark Fibre"
-  ],
-  "closes": "2027-01-11",
-  "days": 14,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/FW0000083591E"
- },
- {
-  "id": "EPADS-215508",
-  "title": "Procurement of Managed Cybersecurity Services for NTC",
-  "buyer": "National Telecommunication Corporation (NTC)",
-  "score": 76,
+  "id": "EPADS-260722",
+  "title": "LED/066/26 (Licenses Renewal & SLA for Firewall Solutions (IFW) for Head Office for 01 year)",
+  "buyer": "Sui Northern Gas (SNGPL)",
+  "score": 68,
   "band": "Pursue",
   "play": "lead",
   "sbus": [
    "Enterprise"
   ],
   "products": [
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)",
    "Garaj Security & MSSP"
   ],
-  "closes": "2027-01-08",
-  "days": 11,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/215508"
- },
- {
-  "id": "EPMS-82851",
-  "title": "TENDER NO. 4504 Procurement and Implementation of LESCO Smart BI / BW (AMI Analytics and Business Warehouse)",
-  "buyer": "Power Division",
-  "score": 73,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "M2M Connectivity",
-   "Quantica Analytics as a Service"
-  ],
-  "closes": "2026-12-28",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082851E"
- },
- {
-  "id": "EPMS-82849",
-  "title": "Tender No. 4505 SERVICES OF WAN SECONDARY INTERNET CIR CONNECTIVITY FOR REMOTE SITES AND MPLS SECONDARY DATA CONNECTIVITY BETWEEN DATA CENTER AND DISASTER RECOVERY SITE AND INTERNET CONNECTIVITY CIR AT PR (IT DIRECTORATE AND QUEENS ROAD LAHORE)",
-  "buyer": "Power Division",
-  "score": 69,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Connectivity",
-   "Enterprise"
-  ],
-  "products": [
-   "Business Data: MPLS, IP VPN, Leased Lines & Dark Fibre",
-   "Garaj Backup, DR & Digital Park Colocation",
-   "Business Internet (DIA) & Hosting"
-  ],
-  "closes": "2026-12-28",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082849E"
- },
- {
-  "id": "PITB-65973079",
-  "title": "PROCUREMENT OF IT EQUIPMENT / IT HARDWARE FOR A PROJECT IMPLEMENTED BY PITB (EGOV - 27)",
-  "buyer": "Punjab Information Technology Board (PITB)",
-  "score": 61,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-14",
-  "days": 17,
-  "u": "https://pitb.gov.pk/system/files?file=BD_EGOV_27_Published.pdf"
- },
- {
-  "id": "EPADS-244074",
-  "title": "2CF/0858/2026 Cable Mark Printers, Printing ribbons, Crimping Pliers etc. 08 items",
-  "buyer": "Pakistan Railways",
-  "score": 60,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-12",
+  "closes": "2027-01-13",
   "days": 15,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/244074"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260722"
  },
  {
-  "id": "EPMS-83071",
-  "title": "SSGC/SC/NR/EPADS/14616Hiring Services Third Party Vulnerability Assessment and Penetration Testing of It Systems (As per BOQ) (Under Single Stage One Envelope Bidding Procedure)(On Complete Package Basis).",
-  "buyer": "Sui Southern Gas (SSGC)",
-  "score": 57,
+  "id": "EPADS-218838",
+  "title": "Supply, Installation, Testing and Commissioning of Electronic Queue Management System at SBP Banking Services Corporation, Karachi Office",
+  "buyer": "State Bank of Pakistan (SBP)",
+  "score": 64,
   "band": "Qualify",
   "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-15",
+  "days": 17,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/218838"
+ },
+ {
+  "id": "EPADS-260350",
+  "title": "TENDER FOR RENEWAL OF EXISTING KASPERSKY ANTIVIRUS LICENSES WITH EDR OPTIMUM OPTION",
+  "buyer": "National Investment Trust (NIT)",
+  "score": 62,
+  "band": "Qualify",
+  "play": "lead",
   "sbus": [
    "Enterprise"
   ],
   "products": [
    "Garaj Security & MSSP",
-   "Garaj System Integration, DevOps & Managed Services"
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
   ],
-  "closes": "2026-12-28",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083071E"
+  "closes": "2027-01-08",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/260350"
  },
  {
-  "id": "EPADS-258928",
-  "title": "CCTV Camera System with Complete allied equipment/Accessories and installation Tender No. GUJ/TE/003/2026",
+  "id": "EPADS-237426",
+  "title": "SSGC/SC/PT/EPADS/14642 (SERVICES REQUIRED SCADA TOWER INSTALLATION & TELEMETRY CABLING WORKS FOR MULTIPLE LOCATION OF JHAL-MAGSI PIPELINE)",
+  "buyer": "Sui Southern Gas (SSGC)",
+  "score": 62,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Quantica Infinity IoT Platform & LoRaWAN",
+   "M2M Connectivity"
+  ],
+  "closes": "2027-01-11",
+  "days": 13,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/237426"
+ },
+ {
+  "id": "EPADS-259216",
+  "title": "LED/099/26 (SLA for maintenance and support services of HPE MSL 3040 LTO-08 Tape Library for the period of 02 years)",
   "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 54,
+  "score": 56,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Backup, DR & Digital Park Colocation"
+  ],
+  "closes": "2027-01-11",
+  "days": 13,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/259216"
+ },
+ {
+  "id": "EPADS-262099",
+  "title": "Supply, Installation, Commissioning & Maintenance of Turnstile Gates & Biometric System at Hostels – NUST H-12 Campus, Islamabad",
+  "buyer": "NUST",
+  "score": 51,
   "band": "Qualify",
   "play": "lead",
   "sbus": [
@@ -136,49 +100,15 @@
   "products": [
    "IoT Solutions & Smart City"
   ],
-  "closes": "2027-01-08",
-  "days": 11,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/258928"
- },
- {
-  "id": "EPADS-260929",
-  "title": "Procurement of AI User Licenses",
-  "buyer": "Independent System and Market Operator (ISMO)",
-  "score": 53,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
-  ],
-  "closes": "2027-01-04",
-  "days": 7,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/260929"
- },
- {
-  "id": "EPMS-FW0000083691",
-  "title": "Repair of Hardware (IT Equipment)",
-  "buyer": "Federal Government Organization",
-  "score": 50,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
   "closes": "2027-01-13",
-  "days": 16,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/FW0000083691E"
+  "days": 15,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/262099"
  },
  {
-  "id": "EPMS-82282",
-  "title": "Security Services with Armed Guards for Total Security Cover of SLL at Port Qasim Terminal, Muridke, Haripur Plants, Plot & Shop at Karachi from companies approved by Govt. of Pakistan, having NOC from Ministry of Interior”. as per Terms & Conditions",
-  "buyer": "Sui Southern Gas (SSGC)",
-  "score": 49,
+  "id": "EPMS-83379",
+  "title": "TN-782 EFS # 82878 Supply and installation of networking and Allied equipment",
+  "buyer": "COMSATS University",
+  "score": 48,
   "band": "Watch",
   "play": "lead",
   "sbus": [
@@ -187,102 +117,17 @@
   "products": [
    "Managed Network, NOCaaS & Professional Services"
   ],
-  "closes": "2026-12-28",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082282E"
+  "closes": "2027-01-04",
+  "days": 6,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083379E"
  },
  {
-  "id": "EPMS-83166",
-  "title": "GALLOP TENDER REQUEST FOR BIDS PROCUREMENT OF GOODS PROCUREMENT OF 98\" 4K UHD COMMERCIAL DIGITAL SIGNAGE\" WITH THE REFERENCE OF \"P249918\"",
-  "buyer": "Pakistan Airports Authority / CAA",
-  "score": 46,
+  "id": "EPMS-83526",
+  "title": "Procurement of IT Equipment & Tools for the Repair and Maintenance of Computer Equipment",
+  "buyer": "National Assembly of Pakistan National Assembly Secretariat",
+  "score": 45,
   "band": "Watch",
   "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-28",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083166E"
- },
- {
-  "id": "EPMS-82751",
-  "title": "Hiring of Healthcare Insurance and Medical Services for Employees of Lasbela University Agriculture Water and Marine Sciences (LUAWMS) Uthal",
-  "buyer": "Public universities and boards",
-  "score": 41,
-  "band": "Watch",
-  "play": "lead",
-  "sbus": [
-   "Financial"
-  ],
-  "products": [
-   "JazzSure General Insurance & Bonds"
-  ],
-  "closes": "2026-12-28",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082751E"
- },
- {
-  "id": "EPADS-259750",
-  "title": "Repair of Scanners",
-  "buyer": "Excise & Taxation Department – Islamabad",
-  "score": 40,
-  "band": "Watch",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-01",
-  "days": 4,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/259750"
- },
- {
-  "id": "EPADS-254271",
-  "title": "5 Port Network POE Switch",
-  "buyer": "Pakistan Bureau of Statistics (PBS)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Connectivity"
-  ],
-  "products": [
-   "Managed Network, NOCaaS & Professional Services"
-  ],
-  "closes": "2026-12-31",
-  "days": 3,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/254271"
- },
- {
-  "id": "EPADS-261382",
-  "title": "Provision of Computer Systems, UPS along with battery",
-  "buyer": "Government of Khyber Pakhtunkhwa (other)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-13",
-  "days": 16,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/261382"
- },
- {
-  "id": "EPADS-260953",
-  "title": "REQUIREMENT OF 01 X COMPUJTER, 01 x LAPTOP AND 01 X SCANER FOR - DD (PROCUREMENT) - BUHO",
-  "buyer": "Public universities and boards",
-  "score": 36,
-  "band": "Watch",
-  "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
@@ -290,31 +135,49 @@
    "Garaj Hardware Supply"
   ],
   "closes": "2027-01-04",
-  "days": 7,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/260953"
+  "days": 6,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083526E"
  },
  {
-  "id": "EPADS-260530",
-  "title": "Request for Purchase of Brand-New Laptop for ITG Resource NBP Karachi City",
+  "id": "EPADS-262339",
+  "title": "141865-Supply of Laptop for Mr. Ata UL Mohsin Tahir SVP RE OPS SAP # 9900 RO Jhelum",
   "buyer": "National Bank of Pakistan (NBP)",
-  "score": 31,
-  "band": "Low",
+  "score": 39,
+  "band": "Watch",
   "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
   "products": [
+   "Garaj System Integration, DevOps & Managed Services",
    "Garaj Hardware Supply"
   ],
   "closes": "2026-12-29",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/260530"
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/262339"
  },
  {
-  "id": "EPADS-260917",
-  "title": "Procurement of Laptop",
-  "buyer": "Port authorities (KPT, PQA, GPA)",
-  "score": 25,
+  "id": "EPADS-262231",
+  "title": "Bio Metric and CCTV Cameras",
+  "buyer": "State Life Insurance Corporation",
+  "score": 38,
+  "band": "Watch",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-29",
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/262231"
+ },
+ {
+  "id": "EPADS-262228",
+  "title": "Purchase of Dust Cover for IT equipment of Sector-I Uthal",
+  "buyer": "National Highways & Motorway Police (NHMP)",
+  "score": 34,
   "band": "Low",
   "play": "monitor",
   "sbus": [
@@ -324,7 +187,7 @@
    "Garaj Hardware Supply"
   ],
   "closes": "2026-12-29",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/260917"
+  "days": 0,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/262228"
  }
 ]
