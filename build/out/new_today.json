@@ -1,114 +1,59 @@
 [
  {
-  "id": "EPMS-FW0000083780",
-  "title": "EMPANELMENT OF ADVERTISING AGENCIES FOR A PERIOD OF TWO YEARS",
-  "buyer": "Benazir Income Support Programme (BISP)",
-  "score": 71,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Precision & Contextual Marketing"
-  ],
-  "closes": "2027-01-12",
-  "days": 14,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/FW0000083780E"
- },
- {
-  "id": "EPMS-83778",
-  "title": "Supply of subscription-based license for Four (04) cores of “Microsoft SQL standard database edition for DLP\"",
-  "buyer": "State Bank of Pakistan (SBP)",
-  "score": 65,
-  "band": "Pursue",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)",
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2027-01-11",
-  "days": 13,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083778E"
- },
- {
-  "id": "EPADS-172698",
-  "title": "Supply, Installation, Testing and Commissioning of CCTV Storage System at SBP BSC Quetta",
-  "buyer": "State Bank of Pakistan (SBP)",
-  "score": 63,
+  "id": "EPADS-261055",
+  "title": "LED/067/26 (Licenses Renewal & SLA for Core Network Solution DR for 01 year)",
+  "buyer": "Sui Northern Gas (SNGPL)",
+  "score": 64,
   "band": "Qualify",
-  "play": "lead",
+  "play": "partner",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Hardware Supply",
-   "IoT Solutions & Smart City"
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
   ],
-  "closes": "2027-01-11",
-  "days": 13,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/172698"
+  "closes": "2027-01-13",
+  "days": 15,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/261055"
  },
  {
-  "id": "EPADS-215013",
-  "title": "Purchase of ENTERPRISE GRADE NEXT GENERATION FIREWALL (NGFW) SOLUTION",
-  "buyer": "FIA IBMS DIRECTORATE",
-  "score": 55,
+  "id": "EPADS-250533",
+  "title": "SSGC/SC/EPAD2/PT/14645 (Digitalization & Automation of HR Department – HCM Solution License Acquisition, Configuration, Customization, Data Migration, Integration and implementation of on Premises HCM with 3 Year Support Services )",
+  "buyer": "Sui Southern Gas (SSGC)",
+  "score": 58,
   "band": "Qualify",
-  "play": "lead",
+  "play": "partner",
   "sbus": [
    "Enterprise"
   ],
   "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2027-01-12",
-  "days": 14,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/215013"
- },
- {
-  "id": "EPMS-82593",
-  "title": "Procurement of CCTV IP Camera , NVR and Allied Items",
-  "buyer": "IESCO",
-  "score": 55,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082593E"
- },
- {
-  "id": "EPMS-82734",
-  "title": "Retender-Renewal of Support and License Subscription for Web Application Firewall (WAF)",
-  "buyer": "Finance Division",
-  "score": 54,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP",
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)",
    "Garaj System Integration, DevOps & Managed Services"
   ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082734E"
+  "closes": "2027-01-11",
+  "days": 13,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/250533"
  },
  {
-  "id": "EPMS-82588",
-  "title": "Procurement of IT Equipment (Queue Management System & LED TV)\"",
-  "buyer": "IESCO",
+  "id": "EPADS-264040",
+  "title": "FCS/MDR/TE/061/26",
+  "buyer": "Sui Northern Gas (SNGPL)",
+  "score": 56,
+  "band": "Qualify",
+  "play": "lead",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj Security & MSSP"
+  ],
+  "closes": "2027-01-08",
+  "days": 10,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264040"
+ },
+ {
+  "id": "EPADS-235542",
+  "title": "Renewal of in-use iThenticate Software Subscription",
+  "buyer": "State Bank of Pakistan (SBP)",
   "score": 52,
   "band": "Qualify",
   "play": "partner",
@@ -116,192 +61,38 @@
    "Enterprise"
   ],
   "products": [
-   "Garaj System Integration, DevOps & Managed Services",
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082588E"
- },
- {
-  "id": "EPMS-83754",
-  "title": "Procurement of 46x Body-Worn Camera Systems",
-  "buyer": "Defence procurement directorates",
-  "score": 51,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2027-01-18",
-  "days": 20,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083754E"
- },
- {
-  "id": "EPMS-82585",
-  "title": "Procurement of IT Equipment (Desktop,LED Monitor & ADF Scanner)",
-  "buyer": "IESCO",
-  "score": 50,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082585E"
- },
- {
-  "id": "EPMS-82592",
-  "title": "Procurement of Biometric Attendance Device",
-  "buyer": "IESCO",
-  "score": 48,
-  "band": "Watch",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082592E"
- },
- {
-  "id": "EPADS-261499",
-  "title": "SBP RAAST RSA SecureID Tokens",
-  "buyer": "National Savings (CDNS)",
-  "score": 46,
-  "band": "Watch",
-  "play": "lead",
-  "sbus": [
-   "Financial"
-  ],
-  "products": [
-   "JazzCash Collections & Bill Payments"
+   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
   ],
   "closes": "2026-12-30",
   "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/261499"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/235542"
  },
  {
-  "id": "EPMS-82860",
-  "title": "Batteries IOT & other Batteries",
-  "buyer": "Sui Northern Gas (SNGPL)",
-  "score": 46,
-  "band": "Watch",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Quantica Infinity IoT Platform & LoRaWAN"
-  ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000082860E"
- },
- {
-  "id": "EPADS-263488",
-  "title": "I.T Items",
-  "buyer": "State Life Insurance Corporation",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263488"
- },
- {
-  "id": "EPADS-263626",
-  "title": "Data Loger: WI-FI/Cloud Temperature & Humidity Data for QCL",
-  "buyer": "National Institutes of Health (NIH)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise",
-   "Connectivity"
-  ],
-  "products": [
-   "Garaj Sovereign Cloud (IaaS, Storage, DBaaS)",
-   "SD-WAN, Managed Wi-Fi & Office-in-a-Box"
-  ],
-  "closes": "2026-12-31",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263626"
- },
- {
-  "id": "EPADS-263581",
-  "title": "Consultancy Service for Vulnerability Assessment and Penetration Testing (VAPT)",
-  "buyer": "Public Private Partnership Authority (P3A)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-31",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263581"
- },
- {
-  "id": "EPADS-255423",
-  "title": "Renewal of VERITAS Backup Exec Software License for One Year",
-  "buyer": "Universal Service Fund (USF)",
-  "score": 39,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Productivity & Licences (Microsoft 365, Odoo, Garaj 24/7)"
-  ],
-  "closes": "2027-01-01",
-  "days": 3,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/255423"
- },
- {
-  "id": "EPADS-263632",
-  "title": "Procurement of Ubiquiti Lite Beam, POE Adapter and 8 Port Switch for MIS Department",
+  "id": "EPADS-263116",
+  "title": "Procurement of Cisco 12 SFP Ports Switch and 32 Channel Acusense NVR",
   "buyer": "Port authorities (KPT, PQA, GPA)",
   "score": 39,
   "band": "Watch",
   "play": "monitor",
   "sbus": [
+   "Connectivity",
    "Enterprise"
   ],
   "products": [
-   "Garaj System Integration, DevOps & Managed Services"
+   "Managed Network, NOCaaS & Professional Services",
+   "IoT Solutions & Smart City"
   ],
-  "closes": "2027-01-11",
-  "days": 13,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263632"
+  "closes": "2027-01-04",
+  "days": 6,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/263116"
  },
  {
-  "id": "EPMS-83576",
-  "title": "Purchase of Laptops and Scanners",
-  "buyer": "Trading Corporation of Pakistan (TCP)",
+  "id": "EPADS-264427",
+  "title": "Procurement for purchase of Dot-matrix Printers and Computer and Laptop",
+  "buyer": "State Life Insurance Corporation",
   "score": 37,
   "band": "Watch",
-  "play": "partner",
+  "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
@@ -310,64 +101,30 @@
   ],
   "closes": "2026-12-29",
   "days": 0,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083576E"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264427"
  },
  {
-  "id": "EPADS-263611",
-  "title": "purchase of mis. items shields",
-  "buyer": "Federal Ombudsman offices",
-  "score": 35,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
-  "closes": "2026-12-30",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263611"
- },
- {
-  "id": "EPADS-263011",
-  "title": "Renewal of OV Wild Card SSL Certificate Subscription",
-  "buyer": "Financial Monitoring Unit (FMU)",
-  "score": 35,
-  "band": "Watch",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Security & MSSP"
-  ],
-  "closes": "2026-12-30",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263011"
- },
- {
-  "id": "EPADS-263599",
-  "title": "Hot Air Oven Data Loger High Temperature WI-FI Data Loger for QCL",
-  "buyer": "National Institutes of Health (NIH)",
-  "score": 35,
+  "id": "EPADS-264091",
+  "title": "Procurement of PABX System at 2nd Floor President Secretariat NBP Head Office Karachi",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 36,
   "band": "Watch",
   "play": "monitor",
   "sbus": [
    "Connectivity"
   ],
   "products": [
-   "SD-WAN, Managed Wi-Fi & Office-in-a-Box"
+   "Business Telephony & Contact Centre"
   ],
-  "closes": "2026-12-31",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263599"
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264091"
  },
  {
-  "id": "EPADS-263164",
-  "title": "Procurement of CCTV Camera's and Accessories",
-  "buyer": "Public universities and boards",
-  "score": 33,
+  "id": "EPADS-264133",
+  "title": "Supply & Installation of 3KW solar power system(hybrid) with DB Panel & Requisite works at NBP Nokundi Br.The Inverter/UPS & batteries for CCTV were already installed, only solar panels,iron structure,DB Panel,power cable accessories required.",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 34,
   "band": "Low",
   "play": "monitor",
   "sbus": [
@@ -376,15 +133,66 @@
   "products": [
    "IoT Solutions & Smart City"
   ],
-  "closes": "2026-12-31",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263164"
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264133"
  },
  {
-  "id": "EPADS-263161",
-  "title": "Desktop Computer System and Related products",
-  "buyer": "Pakistan Agriculture Research Council (PARC)",
-  "score": 32,
+  "id": "EPADS-264166",
+  "title": "Supply & Installation of 3KW solar power system(hybrid) with DB Panel & Requisite works at NBP Khanozai Br.The Inverter/UPS & batteries for CCTV were already installed, only solar panels,iron structure,DB Panel,power cable accessories required.",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 34,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264166"
+ },
+ {
+  "id": "EPADS-264172",
+  "title": "Supply & Installation of 3KW solar power system(hybrid) with DB Panel & Requisite works at NBP Kharan Br.The Inverter/UPS & batteries for CCTV were already installed, only solar panels,iron structure,DB Panel,power cable accessories required.",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 34,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264172"
+ },
+ {
+  "id": "EPADS-264187",
+  "title": "Supply & Installation of 3KW solar power system(hybrid) with DB Panel & Requisite works at NBP Taftan Br.The Inverter/UPS & batteries for CCTV were already installed, only solar panels,iron structure,DB Panel,power cable accessories required.",
+  "buyer": "National Bank of Pakistan (NBP)",
+  "score": 34,
+  "band": "Low",
+  "play": "monitor",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "IoT Solutions & Smart City"
+  ],
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264187"
+ },
+ {
+  "id": "EPADS-263371",
+  "title": "Procurement of IT equipments",
+  "buyer": "Zarai Taraqiati Bank (ZTBL)",
+  "score": 31,
   "band": "Low",
   "play": "monitor",
   "sbus": [
@@ -393,13 +201,13 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2026-12-29",
-  "days": 0,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263161"
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/263371"
  },
  {
-  "id": "EPADS-262780",
-  "title": "141917 - Supply of Laptop for Muhammad Akhlaq AVP/Regional Agri Head at IDG RO Bannu , KP",
+  "id": "EPADS-264322",
+  "title": "143919 Supply of Laptop for Muhammad Ashraf SVP GM AGRI JHANG",
   "buyer": "National Bank of Pakistan (NBP)",
   "score": 31,
   "band": "Low",
@@ -412,13 +220,13 @@
   ],
   "closes": "2026-12-30",
   "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/262780"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/264322"
  },
  {
-  "id": "EPADS-263653",
-  "title": "Providing and Installation of IP Based CCTV cameras, LCD & UPS",
-  "buyer": "National Institutes of Health (NIH)",
-  "score": 31,
+  "id": "EPADS-263755",
+  "title": "Procurement of Battery for CCTV System at Muhammadi House",
+  "buyer": "Pakistan National Shipping Corporation (PNSC)",
+  "score": 28,
   "band": "Low",
   "play": "monitor",
   "sbus": [
@@ -427,8 +235,8 @@
   "products": [
    "IoT Solutions & Smart City"
   ],
-  "closes": "2026-12-31",
-  "days": 2,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/263653"
+  "closes": "2026-12-30",
+  "days": 1,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/263755"
  }
 ]
