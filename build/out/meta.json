@@ -3,28 +3,28 @@
   "EPADS": {
    "name": "EPADS 2.0 federal e-procurement",
    "url": "https://epads.gov.pk",
-   "pulled": "2027-01-01T18:52:58.000Z",
-   "rows": 1279,
+   "pulled": "2027-01-02T10:24:10.000Z",
+   "rows": 1244,
    "note": "Every open federal procurement on the public board (10 listing pages)."
   },
   "EPMS": {
    "name": "PPRA EPMS active tenders",
    "url": "https://epms.ppra.gov.pk/public/tenders/active-tenders",
-   "pulled": "2027-01-01T18:54:25.000Z",
-   "rows": 2154,
+   "pulled": "2027-01-02T10:25:34.000Z",
+   "rows": 2043,
    "note": "Every active federal tender notice on the PPRA board (38 listing pages)."
   },
   "WB": {
    "name": "World Bank procurement notices API (Pakistan)",
    "url": "https://search.worldbank.org/api/v2/procnotices?format=json&project_ctry_name_exact=Pakistan",
-   "pulled": "2027-01-01T18:54:32.000Z",
+   "pulled": "2027-01-02T10:25:41.000Z",
    "rows": 10,
    "note": "Last 600 Pakistan notices read; open ones kept, ICT-related closed ones kept as history."
   },
   "PITB": {
    "name": "Punjab Information Technology Board (PITB) tender notices",
    "url": "https://pitb.gov.pk/tendernotices",
-   "pulled": "2027-01-01T18:54:38.000Z",
+   "pulled": "2027-01-02T10:25:47.000Z",
    "rows": 7,
    "note": "478 notices read back to 2023-11-03; closed ones kept as history."
   },
@@ -38,17 +38,17 @@
  },
  "dups_removed": 436,
  "scan": {
-  "at": "2027-01-01T18:52:24.000Z",
+  "at": "2027-01-02T10:23:37.000Z",
   "sources": {
    "epads": {
     "ok": true,
-    "rows": 1279,
-    "secs": 34
+    "rows": 1244,
+    "secs": 33
    },
    "epms": {
     "ok": true,
-    "rows": 2154,
-    "secs": 87
+    "rows": 2043,
+    "secs": 84
    },
    "wb": {
     "ok": true,
@@ -62,12 +62,12 @@
    },
    "news": {
     "ok": true,
-    "rows": 372,
+    "rows": 335,
     "secs": 18
    }
   }
  },
- "today": "2027-01-01",
- "open_total": 3014,
+ "today": "2027-01-02",
+ "open_total": 2868,
  "hist_total": 3918
 }

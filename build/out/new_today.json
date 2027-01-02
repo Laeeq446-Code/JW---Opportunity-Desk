@@ -1,77 +1,9 @@
 [
  {
-  "id": "EPADS-197058",
-  "title": "Hiring of Firm for Social Media Revamp and Digital Campaign",
-  "buyer": "Privatisation Commission",
-  "score": 59,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Precision & Contextual Marketing"
-  ],
-  "closes": "2027-01-15",
-  "days": 14,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/197058"
- },
- {
-  "id": "EPMS-84144",
-  "title": "Procurement of Laptops",
-  "buyer": "Power Division",
-  "score": 52,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-11",
-  "days": 10,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000084144E"
- },
- {
-  "id": "EPADS-269956",
-  "title": "Procurement of 46 x Body - Worn Camera System",
-  "buyer": "Walton Cantonment Board",
-  "score": 51,
-  "band": "Qualify",
-  "play": "lead",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "IoT Solutions & Smart City"
-  ],
-  "closes": "2027-01-18",
-  "days": 17,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/269956"
- },
- {
-  "id": "EPMS-83377",
-  "title": "Supply of IT Infrastructure Equipment for Establishment of FCERT",
-  "buyer": "Cabinet Division",
-  "score": 51,
-  "band": "Qualify",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj System Integration, DevOps & Managed Services"
-  ],
-  "closes": "2027-01-13",
-  "days": 12,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083377E"
- },
- {
-  "id": "EPMS-83613",
-  "title": "Provision of Storage & Courier Services for Distribution of Donated Chromebooks All Over Pakistan",
-  "buyer": "Inter Boards Coordination Commission (IBCC)",
-  "score": 43,
+  "id": "EPMS-83185",
+  "title": "procurement of Maintenance & Support Services for Blade Chassis (MX7000) & SAN storage (Unity XT480) Infrastructure for next Three (03) Years",
+  "buyer": "NADRA",
+  "score": 46,
   "band": "Watch",
   "play": "partner",
   "sbus": [
@@ -80,59 +12,8 @@
   "products": [
    "Garaj Hardware Supply"
   ],
-  "closes": "2027-01-05",
-  "days": 4,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083613E"
- },
- {
-  "id": "EPADS-270019",
-  "title": "Procurement of Laptops",
-  "buyer": "Energy Infrastructure Development and Management Company (EIDMC)",
-  "score": 41,
-  "band": "Watch",
-  "play": "partner",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-11",
-  "days": 10,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/270019"
- },
- {
-  "id": "EPADS-270112",
-  "title": "Upgrade of IT equipment (Repair & Maintenance)",
-  "buyer": "Trade Development Authority (TDAP)",
-  "score": 25,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-02",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/270112"
- },
- {
-  "id": "EPADS-270100",
-  "title": "Procurement of IT Equipment",
-  "buyer": "Trade Development Authority (TDAP)",
-  "score": 25,
-  "band": "Low",
-  "play": "monitor",
-  "sbus": [
-   "Enterprise"
-  ],
-  "products": [
-   "Garaj Hardware Supply"
-  ],
-  "closes": "2027-01-02",
-  "days": 1,
-  "u": "https://epads.gov.pk/opportunities/federal/procurements/270100"
+  "closes": "2027-01-04",
+  "days": 2,
+  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083185E"
  }
 ]
