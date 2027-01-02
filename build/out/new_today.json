@@ -1,11 +1,28 @@
 [
  {
-  "id": "EPMS-83185",
-  "title": "procurement of Maintenance & Support Services for Blade Chassis (MX7000) & SAN storage (Unity XT480) Infrastructure for next Three (03) Years",
-  "buyer": "NADRA",
-  "score": 46,
-  "band": "Watch",
+  "id": "EPADS-263722",
+  "title": "Implementation of ERP in TESCO",
+  "buyer": "TESCO",
+  "score": 60,
+  "band": "Qualify",
   "play": "partner",
+  "sbus": [
+   "Enterprise"
+  ],
+  "products": [
+   "Garaj System Integration, DevOps & Managed Services"
+  ],
+  "closes": "2027-01-18",
+  "days": 16,
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/263722"
+ },
+ {
+  "id": "EPADS-270484",
+  "title": "Procurement of Laptop and Tablet with Accessories for National Police Foundation",
+  "buyer": "National Police Foundation",
+  "score": 28,
+  "band": "Low",
+  "play": "monitor",
   "sbus": [
    "Enterprise"
   ],
@@ -14,6 +31,6 @@
   ],
   "closes": "2027-01-04",
   "days": 2,
-  "u": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083185E"
+  "u": "https://epads.gov.pk/opportunities/federal/procurements/270484"
  }
 ]
